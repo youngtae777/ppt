@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My First Presentation</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101827;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.slide {
+  width: min(1000px, 92vw);
+  aspect-ratio: 16 / 9;
+  padding: 8%;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #243b68, #7054b5);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: 0 25px 70px #0008;
+}
+.tag {
+  color: #a9e6ff;
+  letter-spacing: 4px;
+  font-size: 14px;
+  font-weight: bold;
+}
+h1 {
+  font-size: clamp(36px, 7vw, 76px);
+  margin: 25px 0;
+  line-height: 1.15;
+}
+p {
+  color: #e0e7ff;
+  font-size: clamp(15px, 2vw, 23px);
+  line-height: 1.7;
+}
+.line {
+  width: 80px;
+  height: 5px;
+  background: #65e5db;
+  margin: 20px 0;
+}
+.footer {
+  margin-top: 45px;
+  font-size: 13px;
+  color: #c7d2fe;
+}
+</style>
+</head>
+<body>
+  <main class="slide">
+    <div class="tag">MY FIRST PROJECT · 2026</div>
+    <h1>HELLO,<br>WORLD!</h1>
+    <div class="line"></div>
+    <p>
+      나의 첫 번째 GitHub 프로젝트입니다.<br>
+      작은 시작이 새로운 가능성을 만듭니다.
+    </p>
+    <div class="footer">
+      CREATED WITH HTML & CSS
+    </div>
+  </main>
+</body>
+</html>
